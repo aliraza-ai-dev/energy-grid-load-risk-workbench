@@ -1,0 +1,20 @@
+[
+  {
+    "scenario_name": "Normal Grid",
+    "load_mult": 1.0,
+    "renewable_mult": 1.0,
+    "reserve_add_mw": 0.0
+  },
+  {
+    "scenario_name": "Heatwave Peak",
+    "load_mult": 1.25,
+    "renewable_mult": 0.85,
+    "reserve_add_mw": 10.0
+  },
+  {
+    "scenario_name": "Renewable Drop + Line Trip",
+    "load_mult": 1.35,
+    "renewable_mult": 0.45,
+    "reserve_add_mw": 20.0
+  }
+]
